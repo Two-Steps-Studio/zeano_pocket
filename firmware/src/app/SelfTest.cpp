@@ -293,7 +293,8 @@ void tick() {
       if (m.ready && m.simOk && m.registered) {
         finish(Res::Pass, std::string(modem::vendorName(m.vendor)) + (m.op[0] ? ", " : "") + m.op);
       } else if (elapsed() > 120000) {
-        if (!m.ready) finish(Res::Fail, "nie odpowiada: TX GPIO47 przez dzielnik do RXD, RXD modemu do GPIO48 (v1.0: 38), wspólna masa, 3,7-4,2 V");
+        if (!m.ready) finish(Res::Fail, "nie odpowiada: GPIO" + std::to_string(pins::MODEM_TX) + " przez dzielnik do RXD, TXD modemu do GPIO" +
+                                     std::to_string(pins::MODEM_RX) + ", wspólna masa, 3,7-4,2 V");
         else if (!m.simOk) finish(Res::Fail, "brak karty SIM albo włączony PIN");
         else finish(Res::Fail, "brak sieci: antena, zasięg 2G (SIM800L) lub VoLTE u operatora");
       }
