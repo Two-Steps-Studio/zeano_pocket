@@ -62,7 +62,7 @@ OPIS = {
 }
 for nazwa, (tekst, kol) in {
     "LCD_CS": ("Ekran CS", K["ekran"]), "LCD_DC": ("Ekran DC", K["ekran"]), "LCD_MOSI": ("Ekran SDA / SDI (MOSI)", K["ekran"]),
-    "LCD_SCK": ("Ekran SCL / SCK", K["ekran"]), "LCD_BL": ("Ekran LED / BLK", K["ekran"]),
+    "LCD_SCK": ("Ekran SCL / SCK", K["ekran"]), "LCD_BL": ("Ekran BL / LED", K["ekran"]),
     "BTN_TOP": ("Przycisk górny (prawy)", K["przyc"]), "BTN_MID": ("Przycisk środkowy (prawy)", K["przyc"]),
     "BTN_BOTTOM": ("Przycisk dolny (prawy)", K["przyc"]), "BTN_MUSIC": ("Przycisk Muzyka", K["przyc"]),
     "BTN_HOME": ("Przycisk Dom", K["przyc"]), "BTN_CALL": ("Przycisk Dzwoń", K["przyc"]),
@@ -80,10 +80,10 @@ for nazwa, (tekst, kol) in {
 
 KARTY_L = [
     ("Ekran 2,8\" ST7789 (9 pinów)", K["ekran"], [
-        ("GND", "GND"), ("VCC", "3V3"), ("SCL / SCK", G("LCD_SCK")), ("SDA / SDI", G("LCD_MOSI")),
-        ("RES / RESET", "RST (pin EN)"), ("DC", G("LCD_DC")), ("CS", G("LCD_CS")), ("BLK / LED", G("LCD_BL")),
-        ("SDO / MISO", "nie podłączaj"),
-    ], ["SCL/SDA to tu SPI, nie I2C.", "W obudowie: goldpiny kątowe w lewo."]),
+        ("GND", "GND"), ("VCC", "3V3"), ("SCL / SCK", G("LCD_SCK")), ("SDA / SDI / SDA-I", G("LCD_MOSI")),
+        ("RES / RESET", "RST (pin EN)"), ("DC", G("LCD_DC")), ("CS", G("LCD_CS")), ("BL / BLK / LED", G("LCD_BL")),
+        ("SDO / SDA-O / MISO", "nie podłączaj"),
+    ], ["SCL/SDA to tu SPI, nie I2C. Płytki z IM0-IM2: zworki na SPI.", "W obudowie: goldpiny kątowe w lewo."]),
     ("Przyciski 12 x 12 (7 szt.)", K["przyc"], [
         ("Górny (prawy)", G("BTN_TOP")), ("Środkowy (prawy)", G("BTN_MID")), ("Dolny (prawy)", G("BTN_BOTTOM")),
         ("Muzyka", G("BTN_MUSIC")), ("Dom", G("BTN_HOME")), ("Dzwoń (zielony)", G("BTN_CALL")),

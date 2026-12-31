@@ -65,12 +65,14 @@ Najlepiej opisz przyciski taśmą albo kawałkiem kartki. Przy teście łatwiej 
 | VCC | 3V3 (szyna) |
 | GND | GND (szyna) |
 | CS | GPIO10 |
-| RESET | pin **EN** (czasem opisany RST) na ESP32 |
+| RESET (RST) | pin **EN** (czasem opisany RST) na ESP32 |
 | DC | GPIO9 |
-| SDI (MOSI) | GPIO11 |
-| SCK | GPIO12 |
-| LED | GPIO13 |
-| SDO (MISO) | nie podłączaj |
+| SDI (SDA, SDA-I, MOSI) | GPIO11 |
+| SCK (SCL) | GPIO12 |
+| LED (BL, BLK) | GPIO13 |
+| SDO (SDA-O, MISO) | nie podłączaj |
+
+Płytka z tabelką IM0 / IM1 / IM2: zworki ustaw jak w kolumnie **SPI** (nie P8, P16 ani SPI3).
 
 ### A4. Rolka (enkoder)
 

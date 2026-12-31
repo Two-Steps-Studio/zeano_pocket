@@ -48,9 +48,9 @@ Numery dla płytki YD-ESP32-S3 z diodą RGB na GPIO48 (flaga `LUMI_DEVKIT_V10`).
 | | MIC+ / MIC- | mikrofon elektretowy (+ do MIC+) |
 | **Ekran 2,8" ST7789** | VCC / GND | 3V3 / GND |
 | | CS / DC / RESET | GPIO10 / GPIO9 / RST (EN) na płytce ESP32 |
-| | SDA (SDI, MOSI) / SCL (SCK) | GPIO11 / GPIO12 |
-| | LED (BLK) | GPIO13 |
-| | SDO | niepodłączony |
+| | SDA (SDI, SDA-I, MOSI) / SCL (SCK) | GPIO11 / GPIO12 |
+| | BL (LED, BLK) | GPIO13 |
+| | SDO (SDA-O, MISO) | niepodłączony |
 | **Przyciski 12 x 12** (druga nóżka po przekątnej do GND) | prawy górny / środkowy / dolny | GPIO15 / 16 / 17 |
 | | Muzyka / Dom / Dzwoń | GPIO18 / 21 / 39 |
 | **Przycisk zasilania 6 x 6** | | GPIO2 (druga nóżka do GND) |
@@ -60,6 +60,8 @@ Numery dla płytki YD-ESP32-S3 z diodą RGB na GPIO48 (flaga `LUMI_DEVKIT_V10`).
 | **DS3231 mini** (opcja) | VCC / GND / SDA / SCL | 3V3 / GND / GPIO4 / GPIO5 |
 | **TP4056** | B+ / B- | koszyczek 18650 |
 | | OUT+ / OUT- | SIM800L VCC / GND |
+
+Różne płytki ekranu różnie opisują te same piny: SDA-I = SDI = MOSI, SDA-O = SDO = MISO, BL = BLK = LED. Liczą się nazwy, nie kolejność. Jeśli na płytce jest tabelka IM0 / IM1 / IM2 z polami P8, P16, SPI i SPI3, zworki IM muszą stać jak w kolumnie **SPI** (4-przewodowe, z pinem DC). P8 i P16 to tryby równoległe, SPI3 nie używa pinu DC - w obu ekran zostaje biały.
 
 Poziom baterii odczytuje SIM800L (`AT+CBC`), więc dzielnik na GPIO1 nie jest potrzebny.
 

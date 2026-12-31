@@ -124,7 +124,7 @@
 <text x="1160" y="1397" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">13</text>
 <line x1="1121" y1="1390" x2="1080" y2="1390" stroke="#2f6fde" stroke-width="3"/>
 <rect x="740" y="1370" width="340" height="40" rx="9" fill="#2f6fde"/>
-<text x="1066" y="1397" font-size="17" font-weight="700" fill="#fff" text-anchor="end">Ekran LED / BLK</text>
+<text x="1066" y="1397" font-size="17" font-weight="700" fill="#fff" text-anchor="end">Ekran BL / LED</text>
 <rect x="1121" y="1437" width="26" height="26" rx="4" fill="#d9b15a" stroke="#8a6a20"/>
 <circle cx="1134" cy="1450" r="6" fill="#3a2a05"/>
 <text x="1160" y="1457" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">14</text>
@@ -288,7 +288,7 @@
 <text x="56" y="256" font-size="17" fill="#222">SCL / SCK</text>
 <text x="339.2" y="256" font-size="17" fill="#888">→</text>
 <text x="365.2" y="256" font-size="17" font-weight="700" fill="#111">GPIO12</text>
-<text x="56" y="286" font-size="17" fill="#222">SDA / SDI</text>
+<text x="56" y="286" font-size="17" fill="#222">SDA / SDI / SDA-I</text>
 <text x="339.2" y="286" font-size="17" fill="#888">→</text>
 <text x="365.2" y="286" font-size="17" font-weight="700" fill="#111">GPIO11</text>
 <text x="56" y="316" font-size="17" fill="#222">RES / RESET</text>
@@ -300,13 +300,13 @@
 <text x="56" y="376" font-size="17" fill="#222">CS</text>
 <text x="339.2" y="376" font-size="17" fill="#888">→</text>
 <text x="365.2" y="376" font-size="17" font-weight="700" fill="#111">GPIO10</text>
-<text x="56" y="406" font-size="17" fill="#222">BLK / LED</text>
+<text x="56" y="406" font-size="17" fill="#222">BL / BLK / LED</text>
 <text x="339.2" y="406" font-size="17" fill="#888">→</text>
 <text x="365.2" y="406" font-size="17" font-weight="700" fill="#111">GPIO13</text>
-<text x="56" y="436" font-size="17" fill="#222">SDO / MISO</text>
+<text x="56" y="436" font-size="17" fill="#222">SDO / SDA-O / MISO</text>
 <text x="339.2" y="436" font-size="17" fill="#888">→</text>
 <text x="365.2" y="436" font-size="17" font-weight="700" fill="#111">nie podłączaj</text>
-<text x="56" y="464" font-size="15" fill="#555">SCL/SDA to tu SPI, nie I2C.</text>
+<text x="56" y="464" font-size="15" fill="#555">SCL/SDA to tu SPI, nie I2C. Płytki z IM0-IM2: zworki na SPI.</text>
 <text x="56" y="486" font-size="15" fill="#555">W obudowie: goldpiny kątowe w lewo.</text>
 <rect x="40" y="526" width="680" height="336" rx="14" fill="#ffffff" stroke="#23935a" stroke-width="3"/>
 <rect x="40" y="526" width="680" height="40" rx="14" fill="#23935a"/>
